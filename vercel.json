@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/a", "destination": "/business-buyer", "permanent": false },
+    { "source": "/b", "destination": "/founding-financial-officer", "permanent": false },
+    { "source": "/index_business_buyer", "destination": "/business-buyer", "permanent": true },
+    { "source": "/index_founding_financial_officer", "destination": "/founding-financial-officer", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+    }
+  ]
+}
